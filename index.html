@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marc Saez - Sistemas Operativos & Automatización</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+<nav>
+    <div class="logo">MARC SAEZ // 1º DAM B</div>
+    <div class="nav-links">
+        <a href="#historia">Historia</a>
+        <a href="#fundamentos">Mini-Curso</a>
+        <a href="#mantenimiento">Mantenimiento</a>
+        <a href="#exe-guide">BAT a EXE</a>
+        <a href="#quiz">Evaluación</a>
+        <a href="#descargas" class="btn-nav">Descargas</a>
+    </div>
+</nav>
+
+<header>
+    <div class="overlay"></div>
+    <div class="header-content">
+        <h1>Sistemas Operativos &<br><span class="highlight">Automatización Batch</span></h1>
+        <p class="subtitle">Proyecto Académico DAM - IES 2025/2026</p>
+        <div class="team-badge"><i class="fas fa-users"></i> Equipo: Marc Saez (Master)</div>
+    </div>
+</header>
+
+<div class="container">
+
+    <section id="historia">
+        <div class="section-header">
+            <h2><i class="fas fa-history"></i> Historia de los SO</h2>
+            <p>Evolución desde el procesamiento por lotes hasta la nube.</p>
+        </div>
+        
+
+[Image of timeline of operating systems history]
+
+        <div class="content-split">
+            <div class="text-col">
+                <div class="timeline-item">
+                    <h4>1950 - Sistemas por Lotes</h4>
+                    <p>Aparece el concepto de <strong>Batch</strong> para que la CPU no parara entre trabajos. Se usaban tarjetas perforadas.</p>
+                </div>
+                <div class="timeline-item">
+                    <h4>1970 - Era de UNIX</h4>
+                    <p>Nace la portabilidad y el multiusuario. Introducción de los Shell scripts.</p>
+                </div>
+                <div class="timeline-item">
+                    <h4>1990 - Windows y la GUI</h4>
+                    <p>MS-DOS evoluciona. Batch se mantiene como herramienta de administración del sistema.</p>
+                </div>
+            </div>
+            <div class="img-col">
+                <img src="https://images.pexels.com/photos/2582937/pexels-photo-2582937.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Hardware Antiguo">
+            </div>
+        </div>
+    </section>
+
+    <section id="fundamentos">
+        <h2><i class="fas fa-terminal"></i> Mini-Curso: Fundamentos Batch</h2>
+        <p>Aprende a programar tus propios scripts en segundos.</p>
+        
+        <div class="grid">
+            <div class="card">
+                <h3>Sintaxis Básica</h3>
+                <ul>
+                    <li><code>@echo off</code>: Oculta los comandos para ver solo el resultado.</li>
+                    <li><code>set /p</code>: Captura la entrada del usuario.</li>
+                    <li><code>call</code>: Llama a otro script y vuelve (modularidad).</li>
+                    <li><code>pause</code>: Detiene la ejecución para leer el mensaje.</li>
+                </ul>
+            </div>
+            <div class="card terminal-card">
+                <div class="terminal-header">cmd.exe</div>
+                <pre><code>@echo off
+set /p opt="Elige (1-2): "
+if %opt%==1 call Scanner.bat
+pause</code></pre>
+            </div>
+        </div>
+    </section>
+
+    <section id="mantenimiento">
+        <h2><i class="fas fa-tools"></i> Mantenimiento PC: Guía Técnica</h2>
+        <p>¿Qué hacen realmente los scripts que vas a descargar?</p>
+        
+        <div class="grid">
+            <div class="card tool-detail">
+                <h4><i class="fas fa-search"></i> SFC (System File Checker)</h4>
+                <p>Escanea el núcleo de Windows buscando archivos dañados y los reemplaza con la copia original del sistema.</p>
+            </div>
+            <div class="card tool-detail">
+                <h4><i class="fas fa-shield-alt"></i> DISM</h4>
+                <p>Repara la "imagen" de Windows. Si SFC falla, DISM descarga los archivos necesarios desde Microsoft Update.</p>
+            </div>
+            <div class="card tool-detail">
+                <h4><i class="fas fa-network-wired"></i> Netstat</h4>
+                <p>Auditoría de red: muestra quién está conectado a tu PC y a través de qué puertos.</p>
+            </div>
+        </div>
+
+        <div class="how-to-build">
+            <h3>Cómo construirlo guiado</h3>
+            <ol>
+                <li>Crea un menú principal con <code>choice</code> o <code>set /p</code>.</li>
+                <li>Usa <code>call Scanner.bat</code> para que el código sea modular.</li>
+                <li>Añade <code>> logs.txt</code> al final de los comandos para guardar resultados.</li>
+            </ol>
+        </div>
+    </section>
+
+    <section id="exe-guide" class="extra-section">
+        <h2><i class="fas fa-file-export"></i> Extra: Convertir BAT a EXE</h2>
+        <div class="tutorial-box">
+            <p>Para proteger tu código y añadir iconos, usa <strong>"Bat To Exe Converter"</strong>:</p>
+            <div class="steps">
+                <span>1. Carga tu .bat</span> → <span>2. Elige un icono (.ico)</span> → <span>3. Activa "Invisible" si quieres que no se vea la consola</span> → <span>4. ¡Compilar!</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="quiz">
+        <h2><i class="fas fa-user-graduate"></i> Evaluación de Sistemas</h2>
+        <div class="card quiz-card">
+            <div id="quiz-container">
+                <p id="question">¿Qué comando se usa para llamar a otro script en Batch?</p>
+                <button onclick="checkAnswer('call')">call</button>
+                <button onclick="checkAnswer('run')">run</button>
+                <button onclick="checkAnswer('goto')">goto</button>
+            </div>
+            <div id="diploma" style="display:none;">
+                <h3>🎓 ¡Certificado Obtenido!</h3>
+                <p>Has demostrado conocimientos nivel Excelencia en Sistemas.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="descargas" class="download-section">
+        <h2>Zona de Descargas</h2>
+        <div class="download-grid">
+            <a href="MantenimientoV.2.bat" download class="btn-download">
+                <i class="fas fa-file-code"></i> Descargar MantenimientoV.2
+            </a>
+            <a href="Scanner.bat" download class="btn-download">
+                <i class="fas fa-microchip"></i> Descargar Scanner.bat
+            </a>
+        </div>
+    </section>
+
+</div>
+
+<footer>
+    <p>Marc Saez - IES DAM - Proyecto Sistemas 2026</p>
+    <p>URL del proyecto: <strong>www.marc-sistemas-dam.es</strong></p>
+</footer>
+
+<script>
+function checkAnswer(ans) {
+    if(ans === 'call') {
+        document.getElementById('quiz-container').style.display = 'none';
+        document.getElementById('diploma').style.display = 'block';
+    } else {
+        alert('Casi... ¡Repasa el mini-curso!');
+    }
+}
+</script>
+
+</body>
+</html>
